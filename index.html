@@ -59,6 +59,9 @@
   .resbar{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px}
   .resbar h2{font-size:22px;font-weight:700;letter-spacing:-.01em}
   .resbar .cnt{font-size:13px;color:var(--muted)}
+  #winSection{margin-bottom:34px}
+  #winSection .resbar h2{display:inline-flex;align-items:center;gap:9px}
+  #winSection .resbar h2::before{content:"";width:9px;height:9px;border-radius:2px;background:#F0C24B;box-shadow:0 0 0 4px rgba(240,194,75,.18)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
   .card{background:var(--card);border:1px solid var(--line2);border-radius:var(--r-card);overflow:hidden;cursor:pointer;transition:.16s;display:flex;flex-direction:column}
   .card:hover{transform:translateY(-3px);border-color:rgba(22,227,193,.4)}
@@ -66,6 +69,8 @@
   .card.has-demo:hover{border-color:rgba(22,227,193,.8)}
   .card.has-both{border-color:rgba(196,138,46,.6)}
   .card.has-both:hover{border-color:rgba(196,138,46,.95)}
+  .card.podium{border-color:color-mix(in srgb,var(--aw,#F0C24B) 60%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--aw,#F0C24B) 22%,transparent)}
+  .card.podium:hover{border-color:var(--aw,#F0C24B)}
   .cover{aspect-ratio:5/3;position:relative;background:#1b1f1c;overflow:hidden}
   .cover img{width:100%;height:100%;object-fit:cover}
   .cover .tag{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:6px;height:23px;padding:0 9px;border-radius:var(--r-pill);font-size:11px;font-weight:700;background:rgba(15,16,16,.7);backdrop-filter:blur(4px);border:1px solid var(--line2)}
@@ -74,6 +79,10 @@
   .cover .vbadge{display:inline-flex;align-items:center;gap:5px;height:23px;padding:0 9px;border-radius:var(--r-pill);font-size:10.5px;font-weight:700;letter-spacing:.02em;background:rgba(22,227,193,.92);color:var(--ink)}
   .cover .vbadge.demo{background:rgba(15,16,16,.7);color:var(--text);border:1px solid var(--line2);backdrop-filter:blur(4px)}
   .cover .vbadge svg{width:10px;height:10px}
+  .award{display:inline-flex;align-items:center;gap:5px;height:23px;padding:0 9px;border-radius:var(--r-pill);font-size:10.5px;font-weight:700;letter-spacing:.02em;
+    background:color-mix(in srgb,var(--aw,#F0C24B) 92%,black 8%);color:var(--ink);border:1px solid rgba(15,16,16,.25)}
+  .award svg{width:11px;height:11px}
+  .cover .award{position:absolute;bottom:10px;left:10px}
   .c-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:6px;flex:1}
   .c-name{font-size:16px;font-weight:600;letter-spacing:-.01em}
   .thumbs{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;margin-left:6px;color:var(--accent)}
@@ -93,6 +102,7 @@
   .m-close:hover{background:rgba(15,16,16,.9)}
   .m-body{padding:24px 26px 28px}
   .m-tag{display:inline-flex;align-items:center;gap:7px;height:26px;padding:0 11px;border-radius:var(--r-pill);font-size:12px;font-weight:700}
+  .m-award{margin-left:8px;height:26px;font-size:12px}
   .m-name{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:12px 0 4px}
   .m-sub{color:var(--muted);font-size:14px;min-height:1px}
   .m-perma{display:inline-block;margin-top:9px;font-size:13px;font-weight:600;color:var(--accent)}
@@ -137,20 +147,26 @@
         </div>
       </aside>
       <main class="main">
-        <div class="resbar"><h2 id="resTitle">All projects</h2><span class="cnt" id="resCount"></span></div>
-        <div class="grid" id="grid"><div class="empty">Loading projects.</div></div>
+        <section id="winSection" hidden>
+          <div class="resbar"><h2 id="winTitle">Winners</h2><span class="cnt" id="winCount"></span></div>
+          <div class="grid" id="winGrid"></div>
+        </section>
+        <div id="allSection">
+          <div class="resbar"><h2 id="resTitle">All projects</h2><span class="cnt" id="resCount"></span></div>
+          <div class="grid" id="grid"><div class="empty">Loading projects.</div></div>
+        </div>
       </main>
     </div>
   </div>
 
   <div class="scrim" id="scrim"><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
 
-  <script src="./data.js?v=4"></script>
+  <script src="./data.js?v=5"></script>
   <script src="./cover.js?v=2"></script>
-  <script src="./core.js?v=3"></script>
+  <script src="./core.js?v=4"></script>
   <script>
   (function(){
-    const {D,byId,coverHTML,linkIcons,linkButtons,categoriesIn,detailMeta,voteThumbs}=QH;
+    const {D,byId,coverHTML,linkIcons,linkButtons,categoriesIn,detailMeta,voteThumbs,awardRank,awardPill}=QH;
     const TRACKS=D.tracks; let track="all", cat="all", demo="all", q="";
     const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
     const LINK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-9 9M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>';
@@ -162,7 +178,9 @@
     const tl=document.getElementById("trackList"), cl=document.getElementById("catList"),
           dl=document.getElementById("demoList"), grid=document.getElementById("grid"),
           searchInput=document.getElementById("searchInput"), searchClear=document.getElementById("searchClear"),
-          filterGroups=document.getElementById("filterGroups");
+          filterGroups=document.getElementById("filterGroups"),
+          winSection=document.getElementById("winSection"), winGrid=document.getElementById("winGrid"),
+          winCount=document.getElementById("winCount"), allSection=document.getElementById("allSection");
 
     // the demo toggle is the top-level filter; track + category scope within it
     function base(){
@@ -200,25 +218,46 @@
       cl.innerHTML=h;
       cl.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{cat=b.dataset.c;renderAll();});
     }
+    function cardHTML(p){
+      const tt=byId[p.track];
+      const border=p.hasDemo&&p.hasLiveDemo?'has-both':p.hasDemo?'has-demo':'';
+      const aw=p.podium&&QH.AWARDS[p.award];
+      return `<article class="card ${border}${p.podium?' podium':''}" data-id="${p.id}"${aw?` style="--aw:${aw.color}"`:""}>
+        <div class="cover">${coverHTML(p)}<span class="tag"><span class="swatch" style="background:${tt.color}"></span>${tt.short}</span>${(p.hasLiveDemo||p.hasDemo)?`<span class="badges">${p.hasLiveDemo?`<span class="vbadge demo">${LINK}Demo</span>`:""}${p.hasDemo?`<span class="vbadge">${PLAY}Video</span>`:""}</span>`:""}${awardPill(p)}</div>
+        <div class="c-body"><div class="c-name">${p.name}${voteThumbs(p)}</div>${p.team?`<div class="c-team">${p.team}</div>`:""}
+        <div class="c-meta"><span class="c-cat">${p.category}</span><span class="c-links">${linkIcons(p)}</span></div></div>
+      </article>`;
+    }
+    function bind(el){ el.querySelectorAll(".card").forEach(c=>c.onclick=()=>openModal(c.dataset.id)); }
     function renderGrid(){
       const needle=q.trim().toLowerCase();
       const list=searching()
         ? D.projects.filter(p=>p.name.toLowerCase().includes(needle))
         : base().filter(p=>(track==="all"||p.track===track)&&(cat==="all"||p.category===cat));
       const t=track==="all"?null:byId[track];
+      // filters/search apply once to the whole list, then we split podium winners out
+      const winners=list.filter(p=>p.podium).sort((a,b)=>awardRank(a)-awardRank(b)||a.name.localeCompare(b.name));
+      const rest=list.filter(p=>!p.podium);
+
+      winSection.hidden=!winners.length;
+      if(winners.length){
+        winCount.textContent=`${winners.length} project${winners.length===1?"":"s"}`;
+        winGrid.innerHTML=winners.map(cardHTML).join("");
+        bind(winGrid);
+      }
+
       document.getElementById("resTitle").textContent = searching()
         ? `Search by "${q.trim()}"`
         : (t?t.name:"All projects")+(cat==="all"?"":` · ${cat}`)+(demo==="yes"?" · with video":demo==="live"?" · with live demo":demo==="vote"?" · with social vote":"");
-      document.getElementById("resCount").textContent = `${list.length} project${list.length===1?"":"s"}`;
-      if(!list.length){grid.innerHTML=`<div class="empty">${searching()?"Nothing to show":"No projects match this filter."}</div>`;return;}
-      grid.innerHTML=list.map(p=>{const tt=byId[p.track];
-        const border=p.hasDemo&&p.hasLiveDemo?'has-both':p.hasDemo?'has-demo':'';
-        return `<article class="card ${border}" data-id="${p.id}">
-          <div class="cover">${coverHTML(p)}<span class="tag"><span class="swatch" style="background:${tt.color}"></span>${tt.short}</span>${(p.hasLiveDemo||p.hasDemo)?`<span class="badges">${p.hasLiveDemo?`<span class="vbadge demo">${LINK}Demo</span>`:""}${p.hasDemo?`<span class="vbadge">${PLAY}Video</span>`:""}</span>`:""}</div>
-          <div class="c-body"><div class="c-name">${p.name}${voteThumbs(p)}</div>${p.team?`<div class="c-team">${p.team}</div>`:""}
-          <div class="c-meta"><span class="c-cat">${p.category}</span><span class="c-links">${linkIcons(p)}</span></div></div>
-        </article>`;}).join("");
-      grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>openModal(c.dataset.id));
+      // hide the "All projects" block entirely when the only matches are winners
+      allSection.hidden = !rest.length && winners.length>0;
+      document.getElementById("resCount").textContent = `${rest.length} project${rest.length===1?"":"s"}`;
+      if(!rest.length){
+        grid.innerHTML = winners.length ? "" : `<div class="empty">${searching()?"Nothing to show":"No projects match this filter."}</div>`;
+        return;
+      }
+      grid.innerHTML=rest.map(cardHTML).join("");
+      bind(grid);
     }
     function renderAll(){renderDemoList();renderTrackList();renderCatList();filterGroups.hidden=searching();renderGrid();}
     document.getElementById("reset").onclick=()=>{track="all";cat="all";demo="all";renderAll();};
@@ -238,7 +277,7 @@
       modalEl.innerHTML=`
         <div class="m-cover">${coverHTML(p)}<button class="m-close" aria-label="Close">✕</button></div>
         <div class="m-body">
-          <span class="m-tag" style="background:${t.color}22;color:${t.color}"><span style="width:7px;height:7px;border-radius:2px;background:${t.color}"></span>${t.name}</span>
+          <span class="m-tag" style="background:${t.color}22;color:${t.color}"><span style="width:7px;height:7px;border-radius:2px;background:${t.color}"></span>${t.name}</span>${p.podium?awardPill(p).replace('class="award"','class="award m-award"'):""}
           <h2 class="m-name">${p.name}${voteThumbs(p)}</h2><div class="m-sub">${p.team?`by ${p.team}`:""}${p.company&&p.company!==p.team?` · ${p.company}`:""}</div>
           <a class="m-perma" href="./projects/${p.id}.html">Open full project page ↗</a>
           <div class="m-grid">${detailMeta(p)}</div>

@@ -134,14 +134,16 @@
   {
     "project_name": "qvac-finance-agent",
     "team_name": null,
-    "description": "Local-first crypto trading intelligence — a multi-agent pipeline analyzes markets and surfaces signals without sending your strategy to the cloud.",
+    "description": "A local-first crypto trading agent that fetches live market data, reasons fully on-device and grounds answers with dual local RAG, optionally planning or placing testnet orders, with keys never leaving the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: qvac — Finance. dark green and teal trading charts, secure vault imagery, futuristic fintech glow. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/kinance/qvac-finance-agent",
     "demo_video": "https://youtu.be/7NrfnMkW6PM",
     "live_demo": null,
     "category": "Finance",
-    "social_vote": 1
+    "social_vote": 1,
+    "podium": true,
+    "award": "Honour Prize"
   },
   {
     "project_name": "AuPass",
@@ -182,14 +184,16 @@
   {
     "project_name": "Edgency",
     "team_name": null,
-    "description": "Mobile emergency companion with AI triage guidance, step-by-step protocols, and quick links to local services — all inference on your phone.",
+    "description": "On-device emergency-response AI that runs fully locally on mobile, giving real-time guidance to civilians and first responders.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Edgency — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/NatX223/Edgency",
     "demo_video": "https://youtu.be/86TxAm9-0_o",
     "live_demo": "https://edgencyapp.vercel.app/",
     "category": "Emergency",
-    "social_vote": 1
+    "social_vote": 1,
+    "podium": true,
+    "award": "Honour Prize"
   },
   {
     "project_name": "Muffin AI",
@@ -302,14 +306,16 @@
   {
     "project_name": "OBDient",
     "team_name": null,
-    "description": "AI car diagnostics over OBD-II — pair an ELM327, read live sensor data, and get plain-language explanations from a fine-tuned local CARpsy model.",
+    "description": "An offline automotive co-pilot that pairs with an ELM327 Bluetooth OBD-II adapter for live sensors and DTCs, then diagnoses in plain language.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: OBDient — Creative. vibrant gradient splashes, generative art particles, playful creative studio energy. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/gazzimon/OBDient/",
     "demo_video": "https://youtu.be/AU2e477oyn0",
     "live_demo": "https://www.fiui.org.ar/",
     "category": "Creative",
-    "social_vote": 1
+    "social_vote": 1,
+    "podium": true,
+    "award": "Track Winner"
   },
   {
     "project_name": "computepool",
@@ -386,14 +392,16 @@
   {
     "project_name": "Triage-0",
     "team_name": null,
-    "description": "WHO-grounded triage support for community health workers in low-connectivity settings — voice or text guidance with verified offline operation.",
+    "description": "An offline clinical triage assistant for community health workers that runs fully on-device, returning a severity card and management plan grounded and constrained by a deterministic WHO decision table. Patient data never leaves the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Triage — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/dmustapha/triage-0",
     "demo_video": "https://www.youtube.com/watch?v=Ws2Me2chnqY",
     "live_demo": null,
     "category": "Emergency",
-    "social_vote": 3
+    "social_vote": 3,
+    "podium": true,
+    "award": "Track Winner"
   },
   {
     "project_name": "body debt",
@@ -446,14 +454,16 @@
   {
     "project_name": "Conduit",
     "team_name": null,
-    "description": "A serverless, peer-to-peer marketplace for AI inference where a settled USD₮ payment is the access handshake — every model runs fully on-device via QVAC, weights never move, and the cloud sees nothing (Sepolia testnet demo).",
+    "description": "A peer-to-peer AI inference marketplace: buyers pay sellers in stablecoin for on-device model inference over encrypted links.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Conduit — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Conduit-Organization/conduit",
     "demo_video": "https://www.youtube.com/watch?v=zTWvUX2r-pQ&feature=youtu.be",
     "live_demo": "https://www.conduitt.xyz/",
     "category": "Web3",
-    "social_vote": 1
+    "social_vote": 1,
+    "podium": true,
+    "award": "3rd place"
   },
   {
     "project_name": "Deskie",
@@ -530,14 +540,16 @@
   {
     "project_name": "Fibiom",
     "team_name": null,
-    "description": "A local-first personal and business finance app with an on-device AI CFO — all AI runs on your machine through the QVAC SDK with no remote inference, and your financial data stays in an encrypted local SQLite store.",
+    "description": "A local-first personal and business finance app that acts as an on-device “AI CFO”, so financial data never leaves the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Fibiom — Finance. dark green and teal trading charts, secure vault imagery, futuristic fintech glow. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/fibiom-org/fibiom-electron",
     "demo_video": "https://www.youtube.com/watch?v=4ocfp8MMLGU",
     "live_demo": null,
     "category": "Finance",
-    "social_vote": 1
+    "social_vote": 1,
+    "podium": true,
+    "award": "2nd place"
   },
   {
     "project_name": "HOLOGRAM",
@@ -602,14 +614,16 @@
   {
     "project_name": "Leash",
     "team_name": "teamMycelium",
-    "description": "Leash is a general-purpose, local-first agent harness — like Codex or Claude Code, but running entirely on-device via QVAC. Swappable models, skills, plugins and MCP tools let it become an auditor, coding assistant, health companion, tax accountant or learning assistant. Built on the Mycelium engine, it adds an encrypted P2P mesh with delegated inference, a CRDT context graph, and a delegation economy — no cloud AI dependency.",
+    "description": "A private, offline, end-to-end encrypted personal AI assistant that runs locally on your devices through QVAC, with no cloud API. Also won the Build in Public track.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Leash — Agent Platform. teal and deep charcoal, interconnected mycelium mesh network spanning multiple devices, glowing nodes and delegation links, modular agent-harness aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/danielAsaboro/Leash",
     "demo_video": "https://www.youtube.com/playlist?list=PLeERy8YL4mpQwT3OwpzOqjp23FlrLQ_1Y",
     "live_demo": "https://www.useleash.xyz/",
     "category": "Agent Platform",
-    "social_vote": 2
+    "social_vote": 2,
+    "podium": true,
+    "award": "1st place"
   },
   {
     "project_name": "LocalVault AI",
@@ -794,14 +808,16 @@
   {
     "project_name": "Survival Co-pilot",
     "team_name": null,
-    "description": "Meshtastic LoRa mesh base station running on-device LLM and RAG via the QVAC SDK to auto-answer survival questions from handheld radios — no internet or cloud.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Survival Co — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
-    "track": "General Purpose",
+    "description": "An off-grid emergency assistant where handheld Meshtastic LoRa radios reach laptop and SBC relay stations that answer survival questions without internet, cell or cloud.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Survival Co — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Tinkerer. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "track": "Tinkerer",
     "github": "https://github.com/Chriskatz/survival-copilot",
     "demo_video": "https://www.youtube.com/@hsiaochris6337",
     "live_demo": null,
     "category": "Emergency",
-    "social_vote": 1
+    "social_vote": 1,
+    "podium": true,
+    "award": "Track Winner"
   },
   {
     "project_name": "Vakeel",
@@ -1214,13 +1230,15 @@
   {
     "project_name": "Custos",
     "team_name": "Tim (@winsznx) + Anu (@svector)",
-    "description": "Air-gapped agentic accounts-payable settlement: reads invoices locally via QVAC (vision/OCR/RAG/tool-calling), verifies against an internal ERP, and stages on-chain USD₮ settlement with a human hold-to-authorize signer. Zero cloud AI; only non-AI remote calls are the Sepolia RPC and a blind P2P relay.",
+    "description": "An air-gapped accounts-payable agent that OCRs and vision-reads vendor invoices on-device, matches them against local books and settles on-chain.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Custos — Finance. deep teal and burnished gold, abstract ledger grid fused with a shield and encrypted invoice glyphs, secure fintech mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/winsznx/custos",
     "demo_video": "https://youtu.be/iwKL3Lr6258?si=aA907k70UCl-ZosH",
     "live_demo": null,
     "category": "Finance / Accounts Payable Automation",
-    "social_vote": 3
+    "social_vote": 3,
+    "podium": true,
+    "award": "Track Winner"
   }
 ]

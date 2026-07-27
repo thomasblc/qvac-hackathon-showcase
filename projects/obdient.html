@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OBDient · QVAC Hackathon</title>
-<meta name="description" content="AI car diagnostics over OBD-II — pair an ELM327, read live sensor data, and get plain-language explanations from a fine-tuned local CARpsy model.">
+<meta name="description" content="An offline automotive co-pilot that pairs with an ELM327 Bluetooth OBD-II adapter for live sensors and DTCs, then diagnoses in plain language.">
 <link rel="canonical" href="https://jazzy-anvil-4vex.here.now/projects/obdient.html">
 <link rel="icon" type="image/svg+xml" href="../assets/qvac-mark.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QVAC Hackathon">
 <meta property="og:title" content="OBDient · QVAC Hackathon">
-<meta property="og:description" content="AI car diagnostics over OBD-II — pair an ELM327, read live sensor data, and get plain-language explanations from a fine-tuned local CARpsy model.">
+<meta property="og:description" content="An offline automotive co-pilot that pairs with an ELM327 Bluetooth OBD-II adapter for live sensors and DTCs, then diagnoses in plain language.">
 <meta property="og:url" content="https://jazzy-anvil-4vex.here.now/projects/obdient.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="OBDient · QVAC Hackathon">
-<meta name="twitter:description" content="AI car diagnostics over OBD-II — pair an ELM327, read live sensor data, and get plain-language explanations from a fine-tuned local CARpsy model.">
+<meta name="twitter:description" content="An offline automotive co-pilot that pairs with an ELM327 Bluetooth OBD-II adapter for live sensors and DTCs, then diagnoses in plain language.">
 <style>
   @font-face{font-family:"Geist";src:url("../assets/Geist.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
   :root{--bg:#161718;--bg2:#171817;--card:#1e1f20;--card2:#252728;--accent:#16e3c1;--ink:#0f1010;--text:#ECF1EE;--muted:#8ca59e;--muted2:#7c7d7e;--line:rgba(48,80,72,.45);--line2:rgba(255,255,255,.06);--r-card:14px;--r-btn:9px;--r-pill:999px}
@@ -37,6 +37,8 @@
   .cover svg{width:100%;height:100%;object-fit:cover}
   .tag{display:inline-flex;align-items:center;gap:7px;height:26px;padding:0 11px;border-radius:var(--r-pill);font-size:12px;font-weight:700;margin:22px 0 0;background:#6878B422;color:#6878B4}
   .tag .sw{width:7px;height:7px;border-radius:2px;background:#6878B4}
+  .award{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;margin:22px 0 0 8px;border-radius:var(--r-pill);font-size:12px;font-weight:700;letter-spacing:.02em;background:color-mix(in srgb,var(--aw,#F0C24B) 92%,black 8%);color:var(--ink);border:1px solid rgba(15,16,16,.25)}
+  .award svg{width:12px;height:12px}
   h1{font-size:34px;font-weight:700;letter-spacing:-.02em;margin:12px 0 4px}
   .thumbs{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;margin-left:8px;color:var(--accent)}
   .thumbs svg{width:.62em;height:.62em}
@@ -64,11 +66,11 @@
 
   <div class="wrap"><main>
     <div class="cover"><img src="../covers/obdient.jpg" alt="OBDient cover" loading="lazy"><span class="badges"><span class="vbadge demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-9 9M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>Demo</span><span class="vbadge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Video</span></span></div>
-    <span class="tag"><span class="sw"></span>Mobile</span>
+    <span class="tag"><span class="sw"></span>Mobile</span><span class="award" style="--aw:#16E3C1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h3v3a4 4 0 0 1-4 4h-.35A5 5 0 0 1 13 11.9V15h2a1 1 0 0 1 0 2H9a1 1 0 0 1 0-2h2v-3.1A5 5 0 0 1 7.35 9H7a4 4 0 0 1-4-4V2h3V1h12v1zM5 4v1a2 2 0 0 0 1 1.73V4H5zm14 0h-1v2.73A2 2 0 0 0 19 5V4zM8 18h8a1 1 0 0 1 1 1v3H7v-3a1 1 0 0 1 1-1z"/></svg>Track Winner</span>
     <h1>OBDient<span class="thumbs" title="1 community vote" aria-label="1 community vote"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></span></h1>
     <div class="sub"></div>
     <div class="m-grid"><div class="m-field"><div class="k">Category</div><div class="v">Creative</div></div><div class="m-field"><div class="k">Track</div><div class="v"><span style="color:#6878B4">Mobile</span></div></div></div>
-    <p class="desc">AI car diagnostics over OBD-II — pair an ELM327, read live sensor data, and get plain-language explanations from a fine-tuned local CARpsy model.</p>
+    <p class="desc">An offline automotive co-pilot that pairs with an ELM327 Bluetooth OBD-II adapter for live sensors and DTCs, then diagnoses in plain language.</p>
     <div class="links"><a class="lk primary" href="https://github.com/gazzimon/OBDient/" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="lk" href="https://youtu.be/AU2e477oyn0" target="_blank" rel="noopener">Video <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="lk" href="https://www.fiui.org.ar/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
     <div class="foot"><a href="../index.html">&larr; Back to all projects</a></div>
   </main></div>

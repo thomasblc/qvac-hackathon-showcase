@@ -4,6 +4,7 @@ A filterable gallery of the QVAC Hackathon I - Unleash Edge AI project submissio
 
 ## What is inside
 
+- A **Winners** section above the main grid that surfaces the hackathon podium and track winners (1st/2nd/3rd place, track winners, honour prizes) with an award pill on each card. Projects flagged with `"podium": true` / `"award": "..."` in `projects.json` render here, and the track/category/search filters apply to it too (e.g. picking Psy Models leaves only the winner in that track).
 - Filter by **track** (General Purpose, Mobile, Psy Models, Tinkerer) and by **category** (Healthcare, Legal, Privacy/Security, Web3, Emergency, and more), with live counts, plus a **Has demo video** filter for the projects that include a demo.
 - A detail **modal** for each project, plus a standalone **page per project** at `projects/<slug>.html` with its own title, description, and Open Graph tags, so any single project can be shared and indexed.
 - A **cover image** per project.

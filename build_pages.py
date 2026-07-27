@@ -28,6 +28,15 @@ TRACK_ID = {
     "psy models": "psy", "psy": "psy", "tinkerer": "tinkerer",
 }
 
+# Hackathon awards -> pill colour. Keys match projects.json `award`.
+AWARDS = {
+    "1st place":    "#F0C24B",
+    "2nd place":    "#C9D2CE",
+    "3rd place":    "#C98A5A",
+    "Track Winner": "#16E3C1",
+    "Honour Prize": "#6878B4",
+}
+
 
 def slugify(s):
     s = re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")
@@ -56,6 +65,8 @@ def adapt(data):
             "description": (r.get("description") or "").strip(),
             "links": links,
             "social_vote": int(r.get("social_vote") or 0),
+            "podium": bool(r.get("podium")),
+            "award": r.get("award") or None,
         })
     return out
 
@@ -81,6 +92,17 @@ def thumbs_html(n):
         return ""
     label = f'{n} community vote{"" if n == 1 else "s"}'
     return f'<span class="thumbs" title="{label}" aria-label="{label}">{THUMB * n}</span>'
+
+
+TROPHY = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h3v3a4 4 0 0 1-4 4h-.35A5 5 0 0 1 13 11.9V15h2a1 1 0 0 1 0 2H9a1 1 0 0 1 0-2h2v-3.1A5 5 0 0 1 7.35 9H7a4 4 0 0 1-4-4V2h3V1h12v1zM5 4v1a2 2 0 0 0 1 1.73V4H5zm14 0h-1v2.73A2 2 0 0 0 19 5V4zM8 18h8a1 1 0 0 1 1 1v3H7v-3a1 1 0 0 1 1-1z"/></svg>')
+
+
+def award_pill(p):
+    award = p.get("award")
+    if not p.get("podium") or award not in AWARDS:
+        return ""
+    return (f'<span class="award" style="--aw:{AWARDS[award]}">'
+            f'{TROPHY}{html.escape(award)}</span>')
 
 
 def link_buttons(links):
@@ -169,6 +191,8 @@ def page(p):
   .cover svg{{width:100%;height:100%;object-fit:cover}}
   .tag{{display:inline-flex;align-items:center;gap:7px;height:26px;padding:0 11px;border-radius:var(--r-pill);font-size:12px;font-weight:700;margin:22px 0 0;background:{t["color"]}22;color:{t["color"]}}}
   .tag .sw{{width:7px;height:7px;border-radius:2px;background:{t["color"]}}}
+  .award{{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;margin:22px 0 0 8px;border-radius:var(--r-pill);font-size:12px;font-weight:700;letter-spacing:.02em;background:color-mix(in srgb,var(--aw,#F0C24B) 92%,black 8%);color:var(--ink);border:1px solid rgba(15,16,16,.25)}}
+  .award svg{{width:12px;height:12px}}
   h1{{font-size:34px;font-weight:700;letter-spacing:-.02em;margin:12px 0 4px}}
   .thumbs{{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;margin-left:8px;color:var(--accent)}}
   .thumbs svg{{width:.62em;height:.62em}}
@@ -196,7 +220,7 @@ def page(p):
 
   <div class="wrap"><main>
     {cover_block}
-    <span class="tag"><span class="sw"></span>{e(t["name"])}</span>
+    <span class="tag"><span class="sw"></span>{e(t["name"])}</span>{award_pill(p)}
     <h1>{e(p["name"])}{thumbs_html(p["social_vote"])}</h1>
     <div class="sub">{("by " + e(p["team"])) if p["team"] else ""}</div>
     <div class="m-grid">{fields}</div>

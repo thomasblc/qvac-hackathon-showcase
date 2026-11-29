@@ -28,6 +28,15 @@ TRACK_ID = {
     "psy models": "psy", "psy": "psy", "tinkerer": "tinkerer",
 }
 
+# Hackathon awards -> pill colour. Keys match projects.json `award`.
+AWARDS = {
+    "1st place":    "#F0C24B",
+    "2nd place":    "#C9D2CE",
+    "3rd place":    "#C98A5A",
+    "Track Winner": "#16E3C1",
+    "Honour Prize": "#6878B4",
+}
+
 
 def slugify(s):
     s = re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")
@@ -55,6 +64,9 @@ def adapt(data):
             "category": r.get("category") or "Other",
             "description": (r.get("description") or "").strip(),
             "links": links,
+            "social_vote": int(r.get("social_vote") or 0),
+            "podium": bool(r.get("podium")),
+            "award": r.get("award") or None,
         })
     return out
 
@@ -70,6 +82,27 @@ def js_str(s):
 
 
 ARROW = '<svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>'
+
+THUMB = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>')
+
+
+def thumbs_html(n):
+    n = int(n or 0)
+    if n <= 0:
+        return ""
+    label = f'{n} community vote{"" if n == 1 else "s"}'
+    return f'<span class="thumbs" title="{label}" aria-label="{label}">{THUMB * n}</span>'
+
+
+TROPHY = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h3v3a4 4 0 0 1-4 4h-.35A5 5 0 0 1 13 11.9V15h2a1 1 0 0 1 0 2H9a1 1 0 0 1 0-2h2v-3.1A5 5 0 0 1 7.35 9H7a4 4 0 0 1-4-4V2h3V1h12v1zM5 4v1a2 2 0 0 0 1 1.73V4H5zm14 0h-1v2.73A2 2 0 0 0 19 5V4zM8 18h8a1 1 0 0 1 1 1v3H7v-3a1 1 0 0 1 1-1z"/></svg>')
+
+
+def award_pill(p):
+    award = p.get("award")
+    if not p.get("podium") or award not in AWARDS:
+        return ""
+    return (f'<span class="award" style="--aw:{AWARDS[award]}">'
+            f'{TROPHY}{html.escape(award)}</span>')
 
 
 def link_buttons(links):
@@ -101,9 +134,16 @@ def page(p):
         + field("Track", f'<span style="color:{t["color"]}">{e(t["name"])}</span>')
     )
     # real AI cover if present, else the deterministic procedural cover
-    has_demo = "Video" in p["links"]
-    badge = ('<span class="vbadge"><svg viewBox="0 0 24 24" fill="currentColor">'
-             '<path d="M8 5v14l11-7z"/></svg>Demo</span>') if has_demo else ""
+    has_video = "Video" in p["links"]
+    has_live_demo = "Live demo" in p["links"]
+    demo_pill = ('<span class="vbadge demo"><svg viewBox="0 0 24 24" fill="none" '
+                 'stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+                 '<path d="M14 3h7v7M21 3l-9 9M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/>'
+                 '</svg>Demo</span>') if has_live_demo else ""
+    video_pill = ('<span class="vbadge"><svg viewBox="0 0 24 24" fill="currentColor">'
+                  '<path d="M8 5v14l11-7z"/></svg>Video</span>') if has_video else ""
+    badge = (f'<span class="badges">{demo_pill}{video_pill}</span>'
+             if (has_live_demo or has_video) else "")
     if (HERE / "covers" / f'{p["id"]}.jpg').exists():
         cover_block = f'<div class="cover"><img src="../covers/{p["id"]}.jpg" alt="{ea(p["name"])} cover" loading="lazy">{badge}</div>'
         cover_script = ""
@@ -144,12 +184,18 @@ def page(p):
   .back{{font-size:13px;font-weight:600;color:var(--muted)}} .back:hover{{color:var(--accent)}}
   main{{padding:26px 0 80px}}
   .cover{{position:relative;aspect-ratio:16/7;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--line2);background:#1b1f1c}}
-  .cover .vbadge{{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(22,227,193,.92);color:var(--ink)}}
+  .cover .badges{{position:absolute;top:12px;right:12px;display:flex;gap:6px}}
+  .cover .vbadge{{display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(22,227,193,.92);color:var(--ink)}}
+  .cover .vbadge.demo{{background:rgba(15,16,16,.7);color:var(--text);border:1px solid var(--line2);backdrop-filter:blur(4px)}}
   .cover .vbadge svg{{width:11px;height:11px}}
   .cover svg{{width:100%;height:100%;object-fit:cover}}
   .tag{{display:inline-flex;align-items:center;gap:7px;height:26px;padding:0 11px;border-radius:var(--r-pill);font-size:12px;font-weight:700;margin:22px 0 0;background:{t["color"]}22;color:{t["color"]}}}
   .tag .sw{{width:7px;height:7px;border-radius:2px;background:{t["color"]}}}
+  .award{{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;margin:22px 0 0 8px;border-radius:var(--r-pill);font-size:12px;font-weight:700;letter-spacing:.02em;background:color-mix(in srgb,var(--aw,#F0C24B) 92%,black 8%);color:var(--ink);border:1px solid rgba(15,16,16,.25)}}
+  .award svg{{width:12px;height:12px}}
   h1{{font-size:34px;font-weight:700;letter-spacing:-.02em;margin:12px 0 4px}}
+  .thumbs{{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;margin-left:8px;color:var(--accent)}}
+  .thumbs svg{{width:.62em;height:.62em}}
   .sub{{color:var(--muted);font-size:14px;min-height:1px}}
   .m-grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}}
   .m-field{{background:var(--bg);border:1px solid var(--line2);border-radius:10px;padding:11px 13px}}
@@ -168,14 +214,14 @@ def page(p):
 </head>
 <body>
   <header class="top"><div class="top-in">
-    <a class="brand" href="../index.html" aria-label="QVAC Hackathon home"><img class="mark" src="../assets/qvac-wordmark.svg" alt="QVAC"><span class="sep"></span><span class="ed">Hackathon <b>Beta Edition</b></span></a>
+    <a class="brand" href="../index.html" aria-label="QVAC Hackathon home"><img class="mark" src="../assets/qvac-wordmark.svg" alt="QVAC"><span class="sep"></span><span class="ed">Hackathon <b>I - Unleash Edge AI</b></span></a>
     <a class="back" href="../index.html">&larr; All projects</a>
   </div></header>
 
   <div class="wrap"><main>
     {cover_block}
-    <span class="tag"><span class="sw"></span>{e(t["name"])}</span>
-    <h1>{e(p["name"])}</h1>
+    <span class="tag"><span class="sw"></span>{e(t["name"])}</span>{award_pill(p)}
+    <h1>{e(p["name"])}{thumbs_html(p["social_vote"])}</h1>
     <div class="sub">{("by " + e(p["team"])) if p["team"] else ""}</div>
     <div class="m-grid">{fields}</div>
     <p class="desc">{e(p["description"])}</p>

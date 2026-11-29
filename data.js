@@ -11,7 +11,8 @@
 
    projects.json record shape (from the export):
      { project_name, team_name, description, image_prompt, track,
-       github, demo_video, live_demo, category }
+       github, demo_video, live_demo, category, social_vote,
+       podium?, award? }
 
    Internal project shape (what core.js and the page consume):
      { id, name, team, company, track(id), category, description,
@@ -21,10 +22,10 @@
 window.HACKATHON = {
   meta: {
     title: "QVAC Hackathon",
-    edition: "Beta Edition",
-    voteOpen: true,
+    edition: "I - Unleash Edge AI",
+    voteOpen: false,
     voteUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfZEmfyO7PniazH4uxhiYKv-nGCWefLR6wXQea0fhZ56B3UaQ/viewform",
-    voteDeadline: "July 4, 2026, 23:59 UTC",
+    voteDeadline: "July 12, 2026, 23:59 UTC",
 
     // Category order for the sub-filter. Categories present in the data render
     // in this order; anything new falls in at the end automatically.
@@ -90,7 +91,11 @@ window.HACKATHON = {
         category: r.category || "Other",
         description: r.description || "",
         links,
-        hasDemo: !!r.demo_video,               // for the "has demo video" filter + card cue
+        hasDemo: !!r.demo_video,               // demo_video -> "Video" pill + "has demo video" filter
+        hasLiveDemo: !!r.live_demo,            // live_demo -> "Demo" pill
+        socialVote: Number(r.social_vote) || 0,// community "thumbs up" count -> thumbs-up icons by the title
+        podium: !!r.podium,                    // podium/track winner -> "Winners" section + award pill
+        award: r.award || null,                // "1st place" | "2nd place" | "3rd place" | "Track Winner" | "Honour Prize"
         image: "./covers/" + id + ".jpg",     // AI cover; falls back to procedural on 404 (see coverHTML)
         image_prompt: r.image_prompt || null, // the generation prompt, kept for re-rolls
       };

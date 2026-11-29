@@ -2,13 +2,14 @@
   {
     "project_name": "Stash.ai",
     "team_name": null,
-    "description": "You already have a place where you dump things — a Discord channel with one member, Telegram \"Saved Messages\", a notes file called stuff.txt. The problem is never saving. It's finding.",
+    "description": "A self-hosted \"save anything\" inbox with a local brain: every link, screenshot, snippet and thought is auto-classified, summarized, tagged, and made semantically searchable — with an Ask mode that answers from your own saved items, 100% on-device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Stash.ai — Productivity. clean white and slate blue, organized workspace abstract, efficient minimal productivity mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/savewithstash/stash",
     "demo_video": "https://youtu.be/DqD801QB88w?si=doznZENXT_Ngj1CZ",
     "live_demo": null,
-    "category": "Productivity"
+    "category": "Productivity",
+    "social_vote": 1
   },
   {
     "project_name": "Quorum",
@@ -19,7 +20,8 @@
     "github": "https://github.com/edycutjong/quorum",
     "demo_video": "https://youtu.be/tnVqrbXNMco",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 1
   },
   {
     "project_name": "Offline Privacy-First AI Office Assistant",
@@ -30,18 +32,20 @@
     "github": "https://github.com/caocname/qvac-privacy-ai-office",
     "demo_video": "https://youtu.be/sHkjUeodIdg",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "stash",
     "team_name": null,
     "description": "A private Android app to save, organize, and find links, notes, and shared text — with on-device AI sorting that never uploads your data.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: stash — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: stash — Productivity. clean white and slate blue, organized workspace abstract, efficient minimal productivity mood. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/fozagtx/stash",
     "demo_video": "https://drive.google.com/file/d/12-rPSsLsGyuLh8P0P2Q3_pJtIAeIcCAH",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Productivity",
+    "social_vote": 1
   },
   {
     "project_name": "Beacon",
@@ -52,7 +56,8 @@
     "github": "https://github.com/edycutjong/beacon",
     "demo_video": "https://youtu.be/148A6cm2VDM",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Pulse",
@@ -63,7 +68,8 @@
     "github": "https://github.com/edycutjong/pulse",
     "demo_video": "https://youtube.com/shorts/jXlt77XjEQg",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 1
   },
   {
     "project_name": "Scarecrow",
@@ -74,7 +80,8 @@
     "github": "https://github.com/edycutjong/scarecrow",
     "demo_video": "https://youtu.be/fB8f_LXUss4",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 2
   },
   {
     "project_name": "Diamesh",
@@ -85,7 +92,8 @@
     "github": "https://github.com/David-Horjet/Diamesh",
     "demo_video": "https://youtu.be/HXhb-YWfmHg?si=NtMZB0dyLFisAoi8",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "MedLifeSim",
@@ -96,7 +104,8 @@
     "github": "https://github.com/pisuthd/medlifesim",
     "demo_video": "https://youtu.be/h1j-_VYcWP8",
     "live_demo": "https://medlifesim.xyz/",
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "Biomed AI",
@@ -107,7 +116,8 @@
     "github": "https://github.com/Handilusa/Biomed-AI",
     "demo_video": "https://youtu.be/9ChBOnDub_I?si=pKfTxL4WH1yn36T9",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "SignSafe",
@@ -118,18 +128,22 @@
     "github": "https://github.com/SunWeb3Sec/SignSafe",
     "demo_video": "https://youtu.be/cNjsG3NFUlc",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 1
   },
   {
     "project_name": "qvac-finance-agent",
     "team_name": null,
-    "description": "Local-first crypto trading intelligence — a multi-agent pipeline analyzes markets and surfaces signals without sending your strategy to the cloud.",
+    "description": "A local-first crypto trading agent that fetches live market data, reasons fully on-device and grounds answers with dual local RAG, optionally planning or placing testnet orders, with keys never leaving the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: qvac — Finance. dark green and teal trading charts, secure vault imagery, futuristic fintech glow. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/kinance/qvac-finance-agent",
     "demo_video": "https://youtu.be/7NrfnMkW6PM",
     "live_demo": null,
-    "category": "Finance"
+    "category": "Finance",
+    "social_vote": 1,
+    "podium": true,
+    "award": "Honour Prize"
   },
   {
     "project_name": "AuPass",
@@ -140,7 +154,8 @@
     "github": "https://github.com/FelixRodrigues007/qvac-ouro-passaporte",
     "demo_video": "https://youtu.be/zM76XOV0gV0",
     "live_demo": "https://web-felix-rodrigues-projects.vercel.app",
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 1
   },
   {
     "project_name": "QuorumGate",
@@ -151,7 +166,8 @@
     "github": "https://github.com/LevCey/QuorumGate",
     "demo_video": "https://youtu.be/tEbXUtIC73k",
     "live_demo": "https://quorumgate.com",
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 1
   },
   {
     "project_name": "TaleTrip",
@@ -162,29 +178,34 @@
     "github": "https://github.com/web3yaso/taletrip",
     "demo_video": "https://youtu.be/HDn0kAgcNNY",
     "live_demo": null,
-    "category": "Education"
+    "category": "Education",
+    "social_vote": 1
   },
   {
     "project_name": "Edgency",
     "team_name": null,
-    "description": "Mobile emergency companion with AI triage guidance, step-by-step protocols, and quick links to local services — all inference on your phone.",
+    "description": "On-device emergency-response AI that runs fully locally on mobile, giving real-time guidance to civilians and first responders.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Edgency — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/NatX223/Edgency",
     "demo_video": "https://youtu.be/86TxAm9-0_o",
     "live_demo": "https://edgencyapp.vercel.app/",
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 1,
+    "podium": true,
+    "award": "Honour Prize"
   },
   {
     "project_name": "Muffin AI",
     "team_name": null,
-    "description": "Privacy-first personal finance assistant on iOS and Android — budgeting, insights, and chat with your money data kept entirely on-device.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Muffin AI — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "description": "Privacy-first mobile personal finance assistant on iOS and Android — local financial memory across wallets, bank accounts, cards, upcoming payments, and goals, with on-device QVAC-powered chat over your money data.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Muffin AI — Finance. dark green and teal trading charts, secure vault imagery, futuristic fintech glow. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/ssadkov/muffin-ai",
     "demo_video": "https://youtu.be/XZxL72rn7qE",
     "live_demo": null,
-    "category": "Web3"
+    "category": "Finance",
+    "social_vote": 1
   },
   {
     "project_name": "🛡️ DIM Protocol — Digital Immune Mesh",
@@ -192,10 +213,11 @@
     "description": "Collective immunity for Solana wallets — on-device AI detects unlimited-approval drainers and propagates signed warnings across a local mesh.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: 🛡️ DIM Protocol — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
-    "github": "https://github.com/ilichb/QVAC/tree/main",
+    "github": "https://github.com/ilichb/QVAC",
     "demo_video": "https://youtu.be/9YcBIYLc2zQ",
     "live_demo": null,
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 0
   },
   {
     "project_name": "MedVoice",
@@ -206,7 +228,8 @@
     "github": "https://github.com/muhaj-dev/medvoice",
     "demo_video": "https://www.youtube.com/watch?v=FpOGRjWDFWo",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "Lexis",
@@ -217,7 +240,8 @@
     "github": "https://github.com/0xkinno/Lexis",
     "demo_video": "https://youtu.be/8ted6zgIxfc?si=BPbTZvjE1gLAkVbb",
     "live_demo": "https://lexis-drab.vercel.app",
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 1
   },
   {
     "project_name": "QVAC-PrivacyVault",
@@ -228,7 +252,8 @@
     "github": "https://github.com/yogeshkampalliwar/QVAC-PrivacyVault",
     "demo_video": "https://youtube.com/shorts/DunUaL2JzkQ",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 1
   },
   {
     "project_name": "EdgeMaster AI",
@@ -239,18 +264,20 @@
     "github": "https://github.com/MariyaKardash/EdgeMaster-AI",
     "demo_video": "https://youtu.be/PfvyGT0L_oM",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Pouchio AI",
     "team_name": null,
-    "description": "Privacy-first Gmail client with on-device summaries, smart triage, semantic search, and draft replies — powered by local Llama and embedding models.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Pouchio AI — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "description": "Privacy-first Gmail client that summarizes and triages your inbox entirely on-device — on-device summaries, smart triage, semantic search, and draft replies powered by local Llama and embedding models. No email content ever leaves the phone.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Pouchio AI — Productivity / Email. clean inbox and envelope motifs abstracted into flowing data streams, calm indigo and teal gradients, minimalist modern productivity aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/lucasespinosa28/Pouchio",
     "demo_video": "https://www.youtube.com/shorts/aD8F_IOpMLw",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Productivity / Email AI",
+    "social_vote": 1
   },
   {
     "project_name": "Anamnesis",
@@ -261,7 +288,8 @@
     "github": "https://github.com/RaYYeR220/anamnesis",
     "demo_video": "https://youtu.be/HoQwdmkdOPw",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "qvac_mind_ease",
@@ -270,20 +298,24 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: qvac_mind_ease — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/ponchy123/qvac_mind_ease",
-    "demo_video": "https://youtu.be/VIDEO_ID",
+    "demo_video": "https://youtu.be/KdXbatp__9I",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "OBDient",
     "team_name": null,
-    "description": "AI car diagnostics over OBD-II — pair an ELM327, read live sensor data, and get plain-language explanations from a fine-tuned local CARpsy model.",
+    "description": "An offline automotive co-pilot that pairs with an ELM327 Bluetooth OBD-II adapter for live sensors and DTCs, then diagnoses in plain language.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: OBDient — Creative. vibrant gradient splashes, generative art particles, playful creative studio energy. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/gazzimon/OBDient/",
     "demo_video": "https://youtu.be/AU2e477oyn0",
     "live_demo": "https://www.fiui.org.ar/",
-    "category": "Creative"
+    "category": "Creative",
+    "social_vote": 1,
+    "podium": true,
+    "award": "Track Winner"
   },
   {
     "project_name": "computepool",
@@ -294,18 +326,20 @@
     "github": "https://github.com/freedanjeremiah/QVAC-Hackathon",
     "demo_video": "https://youtu.be/7Sbj3S2gGbE",
     "live_demo": null,
-    "category": "DevTools"
+    "category": "DevTools",
+    "social_vote": 1
   },
   {
     "project_name": "Sanctum",
     "team_name": null,
-    "description": "Forensic document analysis for legal and compliance teams — MedPsy-powered review, tamper-evident logging, and mobile access with zero cloud inference.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Sanctum — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "description": "Private health-document analyst that reads your medical records entirely on-device — MedPsy-powered long-context Q&A, prompt-injection defense, PHI-scrubbed optional web research, and forensic logging with zero cloud inference.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Sanctum — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform with document and lock motifs, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/AaroneGeorge/Sanctum",
     "demo_video": "https://www.youtube.com/shorts/6TrYZ-uAV_Y",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "PrivateBounty AI",
@@ -316,7 +350,8 @@
     "github": "https://github.com/Mansi2007275/issue-resolver",
     "demo_video": "https://www.loom.com/share/c893a91b64074a09ab6e8cc7ed14584c",
     "live_demo": null,
-    "category": "Web3"
+    "category": "DevTools",
+    "social_vote": 1
   },
   {
     "project_name": "PHAROS",
@@ -327,7 +362,8 @@
     "github": "https://github.com/Ridwannurudeen/pharos-medical-ai",
     "demo_video": "https://youtu.be/IZ1pvoh76R0",
     "live_demo": "https://pharos.gudman.xyz/",
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "KaleidoMind",
@@ -338,7 +374,8 @@
     "github": "https://github.com/kaleidoswap/kaleido-mind",
     "demo_video": "https://youtu.be/pXhuw_DDHZA",
     "live_demo": "https://kaleidoswap.github.io/kaleido-mind/",
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Nyx",
@@ -349,18 +386,22 @@
     "github": "https://github.com/aar0n4ik/Nyx",
     "demo_video": "https://youtu.be/FG19aIasp4E?si=KK5oqtJb0WalE-Jh",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Triage-0",
     "team_name": null,
-    "description": "WHO-grounded triage support for community health workers in low-connectivity settings — voice or text guidance with verified offline operation.",
+    "description": "An offline clinical triage assistant for community health workers that runs fully on-device, returning a severity card and management plan grounded and constrained by a deterministic WHO decision table. Patient data never leaves the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Triage — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/dmustapha/triage-0",
     "demo_video": "https://www.youtube.com/watch?v=Ws2Me2chnqY",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 3,
+    "podium": true,
+    "award": "Track Winner"
   },
   {
     "project_name": "body debt",
@@ -371,7 +412,8 @@
     "github": "https://github.com/udirobert/bodydebt",
     "demo_video": null,
     "live_demo": "https://bodydebt.thisyearnofear.com",
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "CaseRoom",
@@ -380,9 +422,10 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: CaseRoom — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/alperimo/caseroom",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=V5WPJ37wYOc",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "Chimera",
@@ -391,42 +434,48 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Chimera — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/TerexitariusStomp/localchimera",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=cHYsybxraNg",
     "live_demo": null,
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 1
   },
   {
     "project_name": "Coldwire",
     "team_name": null,
-    "description": "Your watchlist, open positions and strategy never leave your machine.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Coldwire — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "description": "Coldwire is a private trading-signal agent that reads your watchlist, open positions and strategy locally, then returns a structured signal report reasoned by an on-device LLM with RAG. Your positions never leave the device — zero cloud, $0 inference, runs in airplane mode on your own hardware.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Coldwire — Finance. deep charcoal and electric green, abstract candlestick and market-chart glow over a padlocked device silhouette, private trading-terminal mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/tang-vu/coldwire",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=BbDnA8-KgZE",
     "live_demo": "https://coldwire-edge-ai.vercel.app",
-    "category": "Legal"
+    "category": "Finance",
+    "social_vote": 0
   },
   {
     "project_name": "Conduit",
     "team_name": null,
-    "description": "Testnet only. Payments use test USD₮ on Ethereum Sepolia — no real money moves. This is a",
+    "description": "A peer-to-peer AI inference marketplace: buyers pay sellers in stablecoin for on-device model inference over encrypted links.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Conduit — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Conduit-Organization/conduit",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=zTWvUX2r-pQ&feature=youtu.be",
     "live_demo": "https://www.conduitt.xyz/",
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 1,
+    "podium": true,
+    "award": "3rd place"
   },
   {
     "project_name": "Deskie",
     "team_name": null,
-    "description": "Deskie is a learning ai solution in education, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Turns lecture recordings, slides, and PDFs into searchable notes, flashcards, quizzes, and a personal AI tutor — an Electron study companion powered by the QVAC SDK with no cloud.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Deskie — Education. warm orange and soft purple, open book with floating knowledge particles, friendly learning atmosphere. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/JudeTulel/Deskie",
     "demo_video": null,
     "live_demo": "https://deskielanding.vercel.app",
-    "category": "Education"
+    "category": "Education",
+    "social_vote": 1
   },
   {
     "project_name": "Devbrain",
@@ -435,64 +484,72 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Devbrain — DevTools. terminal green on dark charcoal, code brackets and pipeline nodes, developer workspace aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/mrsaints004/Devbrain",
-    "demo_video": null,
+    "demo_video": "https://www.loom.com/share/67d553de53564d7e96ec8b526feea992",
     "live_demo": null,
-    "category": "DevTools"
+    "category": "DevTools",
+    "social_vote": 0
   },
   {
     "project_name": "Doc Red-Flag Scanner",
     "team_name": null,
-    "description": "Doc Red-Flag Scanner is a document ai solution in legal, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Point your camera at a loan, rental, or employment contract — on-device OCR and a local LLM flag predatory clauses and risk levels with no cloud AI or API keys.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Doc Red — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/mikkiiee33/Doc-Red-Flag-Scanner",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/aAsRpLUeeoY",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 0
   },
   {
     "project_name": "edge-clinic-ai",
     "team_name": null,
-    "description": "edge-clinic-ai is a hipaa-compliant health records solution in healthcare, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Fully offline clinical AI for doctors — runs quantized GGUF models via the QVAC SDK for symptom dialogue, diagnosis assistance, patient notes, and treatment suggestions.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: edge — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/bul-python/edge-clinic-ai",
-    "demo_video": null,
+    "demo_video": "https://youtube.com/shorts/cbP7qodct2k?si=eWgbo59qcGH0BKIY",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "EdgeVoC: Private Offline Feedback Analyst",
     "team_name": null,
-    "description": "EdgeVoC: Private Offline Feedback Analyst is a customer feedback ai (edgevoc) solution in business, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "A CLI that reads customer feedback CSVs and produces a Markdown report with themes, pain points, risk signals, and an executive brief — entirely on-device via the QVAC SDK.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: EdgeVoC: Private Offline Feedback Analyst — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Faadil1/edgevoc-qvac",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/l1DPcHAqujM",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "EdgeWell",
     "team_name": null,
-    "description": "Project: EdgeWell — Private, on-device personal health + finance coach",
+    "description": "A private, on-device personal health and finance coach on the QVAC SDK — combining a health agent, a finance agent, a multi-agent orchestrator, and a local RAG index over your notes, with P2P delegation to a peer when you want a bigger model.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: EdgeWell — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/choguun/edgewell/",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/Jmfp6tCzwI4",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "Fibiom",
     "team_name": null,
-    "description": "The WDK wallet extension is a separate companion project (its own repo).",
+    "description": "A local-first personal and business finance app that acts as an on-device “AI CFO”, so financial data never leaves the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Fibiom — Finance. dark green and teal trading charts, secure vault imagery, futuristic fintech glow. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
-    "github": "https://github.com/fibiom-org",
-    "demo_video": null,
+    "github": "https://github.com/fibiom-org/fibiom-electron",
+    "demo_video": "https://www.youtube.com/watch?v=4ocfp8MMLGU",
     "live_demo": null,
-    "category": "Finance"
+    "category": "Finance",
+    "social_vote": 1,
+    "podium": true,
+    "award": "2nd place"
   },
   {
     "project_name": "HOLOGRAM",
@@ -503,73 +560,82 @@
     "github": "https://github.com/Hologram-Technologies/hologram-os",
     "demo_video": null,
     "live_demo": "https://hologram-technologies.github.io/hologram-os/",
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 0
   },
   {
     "project_name": "InferMart",
     "team_name": null,
-    "description": "InferMart is a ai inference marketplace (infermart) solution in infrastructure, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "P2P marketplace where a seller rents spare QVAC inference to a buyer over Holepunch, metering tokens and settling each request in real testnet USDT — no servers or cloud.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: InferMart — Creative. vibrant gradient splashes, generative art particles, playful creative studio energy. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/ajanaku1/InferMart",
     "demo_video": null,
     "live_demo": "https://infermart.vercel.app/",
-    "category": "Creative"
+    "category": "Creative",
+    "social_vote": 1
   },
   {
     "project_name": "KINKEEPER Guardian Mesh",
     "team_name": null,
-    "description": "Important: First run downloads QVAC models from the network (~2–4 GB). After cache, core inference can run offline. Telegram requires internet when enabled.",
+    "description": "Local AI that protects families from scam calls, fake invoices, and social engineering — running on your device via QVAC, not in the cloud.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: KINKEEPER Guardian Mesh — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/mohamedwael201193/KINKEEPER",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/MWqLQz8Nv18",
     "live_demo": "https://kinkeeper-web.vercel.app/",
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 0
   },
   {
     "project_name": "Klaim",
     "team_name": null,
-    "description": "Klaim is a insurance claims (klaim) solution in finance, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Processes insurance claim evidence locally — QVAC OCR, embeddings, and schema-constrained extraction feed deterministic policy evaluation for a signed payout package.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Klaim — Other. abstract sovereign AI edge computing, local neural glow on device silhouette, modern tech gradient. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/0takuc0mrade/Klaim.git",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=hmgaUNO1CIM&feature=youtu.be",
     "live_demo": null,
-    "category": "Other"
+    "category": "Other",
+    "social_vote": 0
   },
   {
     "project_name": "Lantern",
     "team_name": null,
-    "description": "bash npm install npm run check ESLint + 42 no-egress checks + 166 tests, one command npm run demo LANTERNENGINE=mock works on ANY machine, no model download",
+    "description": "A private, fully on-device sight-and-voice assistant for blind and low-vision people — point your camera and ask, and it describes scenes, reads text aloud, identifies money and medication, and warns of hazards, all via QVAC edge AI with nothing leaving your device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Lantern — Accessibility. inclusive soft pastels, universal access symbols, gentle human-centered design motifs. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Tonyflam/lantern",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=mdK6TC9Yk3I",
     "live_demo": null,
-    "category": "Accessibility"
+    "category": "Accessibility",
+    "social_vote": 1
   },
   {
     "project_name": "Leash",
-    "team_name": null,
-    "description": "Leash is a learning ai solution in education, running entirely on-device via QVAC with no cloud AI dependency.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Leash — Education. warm orange and soft purple, open book with floating knowledge particles, friendly learning atmosphere. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "team_name": "teamMycelium",
+    "description": "A private, offline, end-to-end encrypted personal AI assistant that runs locally on your devices through QVAC, with no cloud API. Also won the Build in Public track.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Leash — Agent Platform. teal and deep charcoal, interconnected mycelium mesh network spanning multiple devices, glowing nodes and delegation links, modular agent-harness aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/danielAsaboro/Leash",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/playlist?list=PLeERy8YL4mpQwT3OwpzOqjp23FlrLQ_1Y",
     "live_demo": "https://www.useleash.xyz/",
-    "category": "Education"
+    "category": "Agent Platform",
+    "social_vote": 2,
+    "podium": true,
+    "award": "1st place"
   },
   {
     "project_name": "LocalVault AI",
     "team_name": null,
-    "description": "LocalVault AI is a document ai solution in legal, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Confidential contract intelligence on Windows — QVAC-powered review with policy checks, citation-bound evidence, amendment drafts, and auditable exports, zero remote AI.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: LocalVault AI — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/zcy0109/qvac-localvault-ai",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=Yt7dAAY0po4&feature=youtu.be",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 0
   },
   {
     "project_name": "med-scribe",
@@ -578,9 +644,10 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: med — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/danielamodu/med-scribe",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=CofDl_9ng94",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "MedPsy Edge Agent — Multi-Agent Local Medical AI on QVAC SDK",
@@ -589,9 +656,10 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: MedPsy Edge Agent — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Cubiczan/qvac-medpsy-agent",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=QZ2bBSyTfJQ&feature=youtu.be",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "MeetMind",
@@ -602,7 +670,8 @@
     "github": "https://github.com/ayushsingh82/MeetMind",
     "demo_video": null,
     "live_demo": null,
-    "category": "Productivity"
+    "category": "Productivity",
+    "social_vote": 0
   },
   {
     "project_name": "Meshmind",
@@ -613,29 +682,32 @@
     "github": "https://github.com/sediq247/meshmind",
     "demo_video": null,
     "live_demo": "https://meshmind-7cmd.onrender.com",
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 0
   },
   {
     "project_name": "Offscript",
     "team_name": null,
-    "description": "Offscript is a offline ai assistant (offscript) solution in productivity, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Offline filmmaking assistant — generates scenes, dialogue, shot lists, and character profiles, checks continuity with QVAC RAG, and accepts voice input via Whisper, all on-device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Offscript — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Terese678/offscript",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/T0vTZwPS5go",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Paperdoc",
     "team_name": null,
-    "description": "Paperdoc is a medical paper digitization (paperdoc) solution in healthcare, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Offline medical scribe — records doctor-patient conversations, transcribes with speaker diarization, and generates editable SOAP notes via QVAC with no cloud or PHI leakage.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Paperdoc — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/lksxyz/paperdoc",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=7kHCKzzADKs",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "QVAC Guardian",
@@ -646,7 +718,8 @@
     "github": "https://github.com/3078024889/qvac-guardian",
     "demo_video": null,
     "live_demo": "https://3078024889.github.io/qvac-guardian/",
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 0
   },
   {
     "project_name": "QvacMCP / AI agent-MCP-client",
@@ -655,20 +728,22 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: QvacMCP / AI agent-MCP-client — DevTools. terminal green on dark charcoal, code brackets and pipeline nodes, developer workspace aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/PupusasGame/qvac-mcp",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=PoboRVVynOY&feature=youtu.be",
     "live_demo": null,
-    "category": "DevTools"
+    "category": "DevTools",
+    "social_vote": 0
   },
   {
     "project_name": "RescueMesh",
     "team_name": null,
-    "description": "Note: Run python3 capturescreenshots.py while the app is running to capture these screenshots.",
+    "description": "An offline field-operations AI copilot for emergency and disaster-response teams — on-device LLM reasoning, RAG, and image analysis via QVAC, with peer-to-peer sharing and delegated compute across a local mesh.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: RescueMesh — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Rohan5commit/rescuemesh",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=DTEMiQ3LMkk&feature=youtu.be",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 0
   },
   {
     "project_name": "ScopeLine",
@@ -677,64 +752,72 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: ScopeLine — DevTools. terminal green on dark charcoal, code brackets and pipeline nodes, developer workspace aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/veithly/scopeline",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=BVkk71L4s64&feature=youtu.be",
     "live_demo": "https://scopeline.veithly.workers.dev",
-    "category": "DevTools"
+    "category": "DevTools",
+    "social_vote": 1
   },
   {
     "project_name": "Sehat — On-Device Family Health AI",
     "team_name": null,
-    "description": "Powered by QVAC MedPsy-4B — Tether's own edge medical model. We independently",
+    "description": "An offline-first family health assistant that turns one home PC into a private health hub — ingesting labs, prescriptions, and notes into a local vector index and answering in any language via on-device MedPsy, with nothing leaving the home network.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Sehat — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/PugarHuda/sehat",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/shorts/if1WZOFzKHc?feature=share",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "Solace Mesh",
     "team_name": null,
-    "description": "Solace Mesh is a crypto & blockchain solution in web3, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Multi-agent local RAG with Hyperswarm P2P inference delegation and mock USDT compute settlement — private document search and completions run entirely on-device via the QVAC SDK.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Solace Mesh — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
-    "github": "https://github.com/mamoor123",
-    "demo_video": null,
+    "github": "https://github.com/mamoor123/solace-mesh",
+    "demo_video": "https://www.youtube.com/watch?v=W54gfWcVAeM",
     "live_demo": null,
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 1
   },
   {
     "project_name": "Solace — Sovereign, Local-First AI on the Tether QVAC SDK",
     "team_name": null,
-    "description": "[Eric: add the final YouTube/Drive link here before submitting]",
+    "description": "A local-first AI CFO — a desktop finance app where every piece of intelligence runs entirely on your device. No cloud, no remote inference, no data leaving your machine. Your financial life is private by architecture, not by promise.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Solace — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/aggreyeric/tether-qvac-solace",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=_V6YK6OpjPs&t",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "Suite",
     "team_name": null,
-    "description": "A local-first autonomous agent that runs a small business's entire month-end",
+    "description": "A local-first autonomous agent that runs a small business's entire month-end financial review — every inference runs on-device via the QVAC SDK, so your books never leave your machine. Ships as a cross-platform Electron desktop app.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Suite — DevTools. terminal green on dark charcoal, code brackets and pipeline nodes, developer workspace aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Misty-clouds/suite-local-ai.git",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/RDxtsHmxwfI",
     "live_demo": "https://suite.cloudstech.org",
-    "category": "DevTools"
+    "category": "DevTools",
+    "social_vote": 0
   },
   {
     "project_name": "Survival Co-pilot",
     "team_name": null,
-    "description": "Survival Co-pilot is a rescue mesh communication solution in emergency, running entirely on-device via QVAC with no cloud AI dependency.",
-    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Survival Co — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
-    "track": "General Purpose",
+    "description": "An off-grid emergency assistant where handheld Meshtastic LoRa radios reach laptop and SBC relay stations that answer survival questions without internet, cell or cloud.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Survival Co — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Tinkerer. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "track": "Tinkerer",
     "github": "https://github.com/Chriskatz/survival-copilot",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/@hsiaochris6337",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 1,
+    "podium": true,
+    "award": "Track Winner"
   },
   {
     "project_name": "Vakeel",
@@ -745,29 +828,32 @@
     "github": "https://github.com/gayatri-2219/vakeel-1",
     "demo_video": null,
     "live_demo": "https://vakeel-landing.vercel.app",
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 0
   },
   {
     "project_name": "Vanguard",
     "team_name": null,
-    "description": "A self-hardening immune system for your local-AI fleet.",
+    "description": "A drop-in on-device prompt-injection firewall for local LLMs — a sub-ms regex fast-path, a Hyperswarm P2P mesh that shares attack immunity across your devices, and a LoRA-tuned Qwen3 classifier, no cloud.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Vanguard — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/SyaugiAlkaf/vanguard",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=14Hl1izzAi0&feature=youtu.be",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 0
   },
   {
     "project_name": "Vitalog",
     "team_name": null,
-    "description": "Restricted networks: first-run model downloads need outbound access to the QVAC",
+    "description": "A private, on-device health journal and explainer — log symptoms by voice, understand your own medical documents in plain language, and summarize everything into a doctor-ready one-pager, with all AI running locally via QVAC even in airplane mode.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Vitalog — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "General Purpose",
     "github": "https://github.com/Shady-web/VitalLog-App",
     "demo_video": null,
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "Aegis — Private, Offline Health Copilot",
@@ -776,9 +862,10 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Aegis — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/stetang98/aegis",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=kms9fVN9v7Y",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "Daemon",
@@ -787,20 +874,22 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Daemon — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/pharoxe/daemon-hive-swarm",
-    "demo_video": null,
+    "demo_video": "https://www.loom.com/share/fa60c97639b844029f0d762130d91da3",
     "live_demo": "https://daemon-agent-blond.vercel.app/",
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "DeadLine Guardian",
     "team_name": null,
-    "description": "Every day, people miss important deadlines hidden across:",
+    "description": "An offline-first assistant that captures deadlines from voice notes, PDFs, screenshots, and camera scans entirely on-device via QVAC — no manual entry, no internet, no compromised privacy.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: DeadLine Guardian — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/yashpunmiya/Deadline-Gaurdian",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=SxoFLGghoU8",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "future selves",
@@ -809,42 +898,46 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: future selves — Other. abstract sovereign AI edge computing, local neural glow on device silhouette, modern tech gradient. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/thisyearnofear/futureselves",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/shorts/8RZvAbAHfJI",
     "live_demo": null,
-    "category": "Other"
+    "category": "Other",
+    "social_vote": 0
   },
   {
     "project_name": "hiraia",
     "team_name": null,
-    "description": "Guiding principle: if forced to choose, factual accuracy ranks above perfect Tagalog/Bisaya fluency. A tutor that is occasionally stiff but always correct beats a fluent one that misleads a child.",
+    "description": "An offline, on-device AI Science tutor for Filipino grade-school students — a Tagalog-first, retrieval-augmented tutor whose model, language adapters, science databank, and illustrations all ship inside the APK and run entirely on the phone via QVAC.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: hiraia — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/helloluis/hiraia",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=nmoIvZcPmEE",
     "live_demo": "https://hiraia.b11.dev",
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "Kvaq",
     "team_name": null,
-    "description": "Kvaq is a ai sovereignty platform (kvaq) solution in privacy, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Android on-device AI chat app — routes LLM chat, embeddings, RAG, and Whisper speech through the QVAC SDK in an embedded Bare worker, with no cloud fallback.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Kvaq — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/aljazceru/kvaq",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/shorts/pzDD6g2-d3Y",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Mediscan",
     "team_name": null,
-    "description": "This app is for medicine organization and basic information support only. It is not a replacement for doctors, pharmacists, or professional medical advice.",
+    "description": "An offline-first mobile medicine scanner and personal medication library — scan or upload medicine-label photos, extract text with QVAC OCR, match against a local reference database, and save records to a private vault.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Mediscan — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/reiisuu/mediscan",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=K_HJGqU5m08",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "mem-it",
@@ -853,20 +946,22 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: mem — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/fabianferno/mem-it",
-    "demo_video": null,
+    "demo_video": "https://canva.link/ea5wy6e447bajjm",
     "live_demo": "https://mem-it.vercel.app",
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "Memi",
     "team_name": null,
-    "description": "Memi is a on-device photo ai solution in vision, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "A local-first Android meme maker — snap a photo, run a QVAC multimodal model on-device to draft captions, then save or share with no cloud inference.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Memi — Creative. vibrant gradient splashes, generative art particles, playful creative studio energy. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/fozagtx/memi",
-    "demo_video": null,
+    "demo_video": "https://youtube.com/shorts/Vt6L_0xK5nM",
     "live_demo": null,
-    "category": "Creative"
+    "category": "Creative",
+    "social_vote": 0
   },
   {
     "project_name": "Memoit",
@@ -875,31 +970,34 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Memoit — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/Cavinee/memoit",
-    "demo_video": null,
+    "demo_video": "https://youtube.com/shorts/3IzUAc0YAOM?feature=share",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "Offline Field Copilot",
     "team_name": null,
-    "description": "Offline Field Copilot is a offline ai assistant solution in productivity, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Android field copilot — paste private field notes, ask practical questions, and get concise on-device answers from the QVAC SDK without any cloud LLM APIs.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Offline Field Copilot — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/codeproof-tech/offline-field-copilot",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=IseGv6yqqZE",
     "live_demo": "https://localai.group/",
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 1
   },
   {
     "project_name": "PawVAC",
     "team_name": null,
-    "description": "MedGemma is a human medical model; PawVac uses it for urgency banding and questions-to-ask, not",
+    "description": "A local-first, offline pet-health app — your pet's records, the AI that reasons over them, the embeddings memory, and the safety logic all run on the phone via QVAC (MedGemma-4B, EmbeddingGemma, Whisper, OCR), giving triage guidance with nothing leaving the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: PawVAC — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/LevanIlashvili/PawVAC",
-    "demo_video": null,
+    "demo_video": "https://www.loom.com/share/d2d1cd73cef64baaba6ab503ea3c8104",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "Peek",
@@ -908,42 +1006,46 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Peek — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/bolajiev/peek",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=v1ccUeDxl0o",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "Phone Powered Decentralized AI",
     "team_name": null,
-    "description": "Phone Powered Decentralized AI is a crypto & blockchain solution in web3, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Self-hosted deployer that provisions the acurast-qvac private on-device LLM server to Acurast network phones — one-click deploy with live progress and tunnel URLs.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Phone Powered Decentralized AI — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/AndreasGassmann/acurast-deployer-service",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=PkkPGcsAdEs",
     "live_demo": "https://qvac.acurast.dev/",
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 1
   },
   {
     "project_name": "PhotoPilot with Junction Desktop",
     "team_name": null,
-    "description": "TL;DR — pnpm install && pnpm p2p:bundle, then pnpm ios or pnpm android on a",
+    "description": "A private, on-device photo assistant — edit photos by talking to a small LLM that runs entirely on your phone via QVAC, and hand heavier jobs like image generation or 4× upscaling to a paired desktop over an encrypted P2P link.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: PhotoPilot with Junction Desktop — Productivity. clean white and slate blue, organized workspace abstract, efficient minimal productivity mood. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/tobiaswu/photopilot",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/e0Y-j9JTjUA",
     "live_demo": null,
-    "category": "Productivity"
+    "category": "Productivity",
+    "social_vote": 0
   },
   {
     "project_name": "ResonanceAI",
     "team_name": null,
-    "description": "Note: routing is now a single shared room (the \"Keet model\"), so there are no",
+    "description": "A mobile app that routes the web by meaning instead of an index someone else owns — 100% on-device semantic search and reasoning for Android, built with the QVAC SDK.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: ResonanceAI — Privacy/Security. shield silhouette with encrypted data streams, matte black and electric blue, zero-trust aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/Helldez/Resonance",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=vM0JMjOiRfg",
     "live_demo": null,
-    "category": "Privacy/Security"
+    "category": "Privacy/Security",
+    "social_vote": 0
   },
   {
     "project_name": "Stellar Field",
@@ -952,20 +1054,22 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Stellar Field — Creative. vibrant gradient splashes, generative art particles, playful creative studio energy. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/Rezimod/stellar-field",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=tNtSupP7dYc",
     "live_demo": "https://stellarr.club/field",
-    "category": "Creative"
+    "category": "Creative",
+    "social_vote": 0
   },
   {
     "project_name": "Wayfare",
     "team_name": null,
-    "description": "Flagship and mid-range phones can deliver production-quality AI without sending a single byte to the cloud. Wayfarer proves it.",
+    "description": "A private offline travel companion for Android — translates 49 languages, scans signs and menus with camera OCR, does voice-to-voice translation, and runs a multimodal tool-using agent, all on-device via the QVAC SDK.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Wayfare — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Mobile. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Mobile",
     "github": "https://github.com/prometheus-18/Wayfarer",
     "demo_video": null,
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "Advocate",
@@ -974,20 +1078,22 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Advocate — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/ayushsingh82/Advocate",
-    "demo_video": null,
+    "demo_video": "https://drive.google.com/drive/u/1/folders/1sebdonembROHDf9m9biXmHWbLxxrzadv",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 1
   },
   {
     "project_name": "CareSwarm",
     "team_name": null,
-    "description": "My father is 62 and gets chest tightness when he climbs stairs; it eases when he rests. What should we do?",
+    "description": "A local-first AI agent economy for private healthcare — a swarm of specialist medical agents plan, retrieve guidelines, and answer in your language entirely on an 8GB laptop via QVAC, with heavy inference optionally delegated P2P and paid per job.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: CareSwarm — Web3. purple and cyan decentralized mesh nodes, blockchain lattice, peer-to-peer connection lines on dark background. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/CareSwarm/careswarm",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=w6OD7jEVB4E",
     "live_demo": "https://careswarm-agents.vercel.app",
-    "category": "Web3"
+    "category": "Web3",
+    "social_vote": 1
   },
   {
     "project_name": "ClariMed",
@@ -996,31 +1102,34 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: ClariMed — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/yaswanthme007/clarimed",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/a10Txh8jRCA?si=0V049QI6vkAkVqZf",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "HealthVault Guardian",
     "team_name": null,
-    "description": "HealthVault Guardian is a hipaa-compliant health records solution in healthcare, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Local-first health-record assistant — import records, ask education-focused questions with citations, export visit-prep evidence, and run MedPsy via QVAC with no cloud AI.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: HealthVault Guardian — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/jj5437/healthvault-guardian",
     "demo_video": null,
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "lifeline",
     "team_name": null,
-    "description": "lifeline is a disaster response solution in emergency, running entirely on-device via QVAC with no cloud AI dependency.",
+    "description": "Offline first-aid assistant grounded in a local manual — answers triage questions with citations, delegates heavy models to a peer over encrypted P2P, and falls back locally.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: lifeline — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/harshdev2909/lifeline",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=W-lUp4plt6Y",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 1
   },
   {
     "project_name": "MindMirror",
@@ -1029,31 +1138,34 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: MindMirror — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/Prithiv04/MindMirror",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/MX_bhgXwEMs",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 2
   },
   {
     "project_name": "MindSafe",
     "team_name": null,
-    "description": "javascript import { loadModel } from '@qvac/sdk';",
+    "description": "A fully offline, local-first mental wellness companion — real-time voice conversation, journaling RAG, and OCR medical intake all reasoned on-device by a local MedPsy LLM via the QVAC SDK, with no telemetry or cloud calls.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: MindSafe — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/The-Natri/mindsafe-qvac",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=OX3zr1ghaQM",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "PharmaGuard Edge",
     "team_name": null,
-    "description": "\"Your patient's data never leaves the device. Clinical AI that hospitals can actually deploy.\"",
+    "description": "An offline clinical antibiotic-stewardship assistant — screens PII, checks a local FDA drug cache, and uses QVAC inference to recommend AWaRe-classified antibiotics with audit logs, so patient data never leaves the device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: PharmaGuard Edge — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/prakash023-hub/pharmaguard-edge",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/wxa2SrKU1jE",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 0
   },
   {
     "project_name": "pigeonDoc",
@@ -1062,20 +1174,22 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: pigeonDoc — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/priyanshur66/PigeonDoc",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/cXH7BzyZ1QM",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 1
   },
   {
     "project_name": "Scrubd",
     "team_name": null,
-    "description": "Note: runlog.csv is included in the repository to provide auditable proof of offline performance on the target hardware.",
+    "description": "A fully offline clinical-note PHI de-identifier — detects 18 HIPAA Safe Harbor categories with regex, recovers misses with MedPsy via the QVAC SDK, and replaces PHI with realistic, consistent surrogates, all on-device.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Scrubd — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/Anand-0038/scrubd.git",
-    "demo_video": null,
+    "demo_video": "https://www.loom.com/share/5f3203745ea44ecfa031ddb71995b823",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 1
   },
   {
     "project_name": "Triage Mesh",
@@ -1084,9 +1198,10 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Triage Mesh — Emergency. dramatic amber and red emergency lighting, rescue mesh network nodes, urgent but hopeful atmosphere. Track: Psy Models. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Psy Models",
     "github": "https://github.com/AtharvaWaghchoure/Triage-Mesh",
-    "demo_video": null,
+    "demo_video": "https://youtube.com/shorts/EDo9_651iQE?feature=share",
     "live_demo": null,
-    "category": "Emergency"
+    "category": "Emergency",
+    "social_vote": 1
   },
   {
     "project_name": "AuditPi: On-Device Smart Contract Security Sentinel",
@@ -1095,19 +1210,35 @@
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: AuditPi: On — Legal. deep navy and gold, scales of justice merged with document pages and lock icons, professional corporate mood. Track: Tinkerer. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Tinkerer",
     "github": "https://github.com/AxelNunezArzola11/auditpi",
-    "demo_video": null,
+    "demo_video": "https://youtu.be/DS_E15n6xYg",
     "live_demo": null,
-    "category": "Legal"
+    "category": "Legal",
+    "social_vote": 0
   },
   {
     "project_name": "PocketDoc",
     "team_name": null,
-    "description": "Architecture Note: The BeagleY-AI board (Cortex-A53 / ARMv8.0) cannot run QVAC's native ML binaries directly (they require ARMv8.2+). So the board acts as a lightweight web gateway, and the laptop handles all AI inference via the QVAC SDK.",
+    "description": "A fully offline medical triage assistant — your phone connects over WiFi to a BeagleY-AI board that relays text, voice, and camera queries to a laptop running the QVAC SDK LLM, Whisper STT, and RAG pipeline, with no cloud.",
     "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: PocketDoc — Healthcare. soft medical blue gradients, abstract neural network over heartbeat waveform, clean minimalist hospital-tech aesthetic. Track: Tinkerer. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
     "track": "Tinkerer",
     "github": "https://github.com/devbh04/pocketdoc-beagleY",
-    "demo_video": null,
+    "demo_video": "https://www.youtube.com/watch?v=RdB6BmDRI5I",
     "live_demo": null,
-    "category": "Healthcare"
+    "category": "Healthcare",
+    "social_vote": 2
+  },
+  {
+    "project_name": "Custos",
+    "team_name": "Tim (@winsznx) + Anu (@svector)",
+    "description": "An air-gapped accounts-payable agent that OCRs and vision-reads vendor invoices on-device, matches them against local books and settles on-chain.",
+    "image_prompt": "Wide cinematic background wallpaper for a hackathon project card, no text, no logos, no people faces. Theme: Custos — Finance. deep teal and burnished gold, abstract ledger grid fused with a shield and encrypted invoice glyphs, secure fintech mood. Track: General Purpose. Mood: local-first on-device AI, privacy-preserving, edge computing. 16:9 aspect ratio, subtle depth of field, professional product showcase background.",
+    "track": "General Purpose",
+    "github": "https://github.com/winsznx/custos",
+    "demo_video": "https://youtu.be/iwKL3Lr6258?si=aA907k70UCl-ZosH",
+    "live_demo": null,
+    "category": "Finance / Accounts Payable Automation",
+    "social_vote": 3,
+    "podium": true,
+    "award": "Track Winner"
   }
 ]

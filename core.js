@@ -9,6 +9,30 @@ window.QH = (function () {
   };
   const LINK_LABEL = { github:"GitHub", video:"Video", x:"X / Twitter", demo:"Live demo" };
 
+  // Community "thumbs up" votes, drawn as N repeated icons inline after the title.
+  const THUMB = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>';
+  function voteThumbs(p){
+    const n = (p && p.socialVote) || 0;
+    if (n <= 0) return "";
+    return `<span class="thumbs" title="${n} community vote${n===1?"":"s"}" aria-label="${n} community vote${n===1?"":"s"}">${THUMB.repeat(n)}</span>`;
+  }
+
+  // Hackathon awards -> podium ordering + pill colour. Keys match projects.json `award`.
+  const TROPHY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h3v3a4 4 0 0 1-4 4h-.35A5 5 0 0 1 13 11.9V15h2a1 1 0 0 1 0 2H9a1 1 0 0 1 0-2h2v-3.1A5 5 0 0 1 7.35 9H7a4 4 0 0 1-4-4V2h3V1h12v1zM5 4v1a2 2 0 0 0 1 1.73V4H5zm14 0h-1v2.73A2 2 0 0 0 19 5V4zM8 18h8a1 1 0 0 1 1 1v3H7v-3a1 1 0 0 1 1-1z"/></svg>';
+  const AWARDS = {
+    "1st place":    { rank:1, color:"#F0C24B" },
+    "2nd place":    { rank:2, color:"#C9D2CE" },
+    "3rd place":    { rank:3, color:"#C98A5A" },
+    "Track Winner": { rank:4, color:"#16E3C1" },
+    "Honour Prize": { rank:5, color:"#6878B4" },
+  };
+  function awardRank(p){ const a = AWARDS[p && p.award]; return a ? a.rank : 99; }
+  function awardPill(p){
+    const a = p && p.award && AWARDS[p.award];
+    if (!a) return "";
+    return `<span class="award" style="--aw:${a.color}">${TROPHY}${p.award}</span>`;
+  }
+
   const D = window.HACKATHON;
   const byId = {}; (D.tracks || []).forEach(t => byId[t.id] = t);
 
@@ -45,5 +69,5 @@ window.QH = (function () {
       + `<div class="m-field"><div class="k">Category</div><div class="v">${p.category}</div></div>`;
   }
 
-  return { D, byId, ICON, LINK_LABEL, trackColor, coverHTML, linkIcons, linkButtons, categoriesIn, filterBy, detailMeta };
+  return { D, byId, ICON, LINK_LABEL, trackColor, coverHTML, linkIcons, linkButtons, categoriesIn, filterBy, detailMeta, voteThumbs, AWARDS, awardRank, awardPill };
 })();

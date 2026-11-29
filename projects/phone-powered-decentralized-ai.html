@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Phone Powered Decentralized AI · QVAC Hackathon</title>
-<meta name="description" content="Phone Powered Decentralized AI is a crypto &amp; blockchain solution in web3, running entirely on-device via QVAC with no cloud AI dependency.">
+<meta name="description" content="Self-hosted deployer that provisions the acurast-qvac private on-device LLM server to Acurast network phones — one-click deploy with live progress and tunnel...">
 <link rel="canonical" href="https://jazzy-anvil-4vex.here.now/projects/phone-powered-decentralized-ai.html">
 <link rel="icon" type="image/svg+xml" href="../assets/qvac-mark.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QVAC Hackathon">
 <meta property="og:title" content="Phone Powered Decentralized AI · QVAC Hackathon">
-<meta property="og:description" content="Phone Powered Decentralized AI is a crypto &amp; blockchain solution in web3, running entirely on-device via QVAC with no cloud AI dependency.">
+<meta property="og:description" content="Self-hosted deployer that provisions the acurast-qvac private on-device LLM server to Acurast network phones — one-click deploy with live progress and tunnel...">
 <meta property="og:url" content="https://jazzy-anvil-4vex.here.now/projects/phone-powered-decentralized-ai.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Phone Powered Decentralized AI · QVAC Hackathon">
-<meta name="twitter:description" content="Phone Powered Decentralized AI is a crypto &amp; blockchain solution in web3, running entirely on-device via QVAC with no cloud AI dependency.">
+<meta name="twitter:description" content="Self-hosted deployer that provisions the acurast-qvac private on-device LLM server to Acurast network phones — one-click deploy with live progress and tunnel...">
 <style>
   @font-face{font-family:"Geist";src:url("../assets/Geist.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
   :root{--bg:#161718;--bg2:#171817;--card:#1e1f20;--card2:#252728;--accent:#16e3c1;--ink:#0f1010;--text:#ECF1EE;--muted:#8ca59e;--muted2:#7c7d7e;--line:rgba(48,80,72,.45);--line2:rgba(255,255,255,.06);--r-card:14px;--r-btn:9px;--r-pill:999px}
@@ -30,12 +30,18 @@
   .back{font-size:13px;font-weight:600;color:var(--muted)} .back:hover{color:var(--accent)}
   main{padding:26px 0 80px}
   .cover{position:relative;aspect-ratio:16/7;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--line2);background:#1b1f1c}
-  .cover .vbadge{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(22,227,193,.92);color:var(--ink)}
+  .cover .badges{position:absolute;top:12px;right:12px;display:flex;gap:6px}
+  .cover .vbadge{display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(22,227,193,.92);color:var(--ink)}
+  .cover .vbadge.demo{background:rgba(15,16,16,.7);color:var(--text);border:1px solid var(--line2);backdrop-filter:blur(4px)}
   .cover .vbadge svg{width:11px;height:11px}
   .cover svg{width:100%;height:100%;object-fit:cover}
   .tag{display:inline-flex;align-items:center;gap:7px;height:26px;padding:0 11px;border-radius:var(--r-pill);font-size:12px;font-weight:700;margin:22px 0 0;background:#6878B422;color:#6878B4}
   .tag .sw{width:7px;height:7px;border-radius:2px;background:#6878B4}
+  .award{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;margin:22px 0 0 8px;border-radius:var(--r-pill);font-size:12px;font-weight:700;letter-spacing:.02em;background:color-mix(in srgb,var(--aw,#F0C24B) 92%,black 8%);color:var(--ink);border:1px solid rgba(15,16,16,.25)}
+  .award svg{width:12px;height:12px}
   h1{font-size:34px;font-weight:700;letter-spacing:-.02em;margin:12px 0 4px}
+  .thumbs{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;margin-left:8px;color:var(--accent)}
+  .thumbs svg{width:.62em;height:.62em}
   .sub{color:var(--muted);font-size:14px;min-height:1px}
   .m-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
   .m-field{background:var(--bg);border:1px solid var(--line2);border-radius:10px;padding:11px 13px}
@@ -54,18 +60,18 @@
 </head>
 <body>
   <header class="top"><div class="top-in">
-    <a class="brand" href="../index.html" aria-label="QVAC Hackathon home"><img class="mark" src="../assets/qvac-wordmark.svg" alt="QVAC"><span class="sep"></span><span class="ed">Hackathon <b>Beta Edition</b></span></a>
+    <a class="brand" href="../index.html" aria-label="QVAC Hackathon home"><img class="mark" src="../assets/qvac-wordmark.svg" alt="QVAC"><span class="sep"></span><span class="ed">Hackathon <b>I - Unleash Edge AI</b></span></a>
     <a class="back" href="../index.html">&larr; All projects</a>
   </div></header>
 
   <div class="wrap"><main>
-    <div class="cover"><img src="../covers/phone-powered-decentralized-ai.jpg" alt="Phone Powered Decentralized AI cover" loading="lazy"></div>
+    <div class="cover"><img src="../covers/phone-powered-decentralized-ai.jpg" alt="Phone Powered Decentralized AI cover" loading="lazy"><span class="badges"><span class="vbadge demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-9 9M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>Demo</span><span class="vbadge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Video</span></span></div>
     <span class="tag"><span class="sw"></span>Mobile</span>
-    <h1>Phone Powered Decentralized AI</h1>
+    <h1>Phone Powered Decentralized AI<span class="thumbs" title="1 community vote" aria-label="1 community vote"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></span></h1>
     <div class="sub"></div>
     <div class="m-grid"><div class="m-field"><div class="k">Category</div><div class="v">Web3</div></div><div class="m-field"><div class="k">Track</div><div class="v"><span style="color:#6878B4">Mobile</span></div></div></div>
-    <p class="desc">Phone Powered Decentralized AI is a crypto &amp; blockchain solution in web3, running entirely on-device via QVAC with no cloud AI dependency.</p>
-    <div class="links"><a class="lk primary" href="https://github.com/AndreasGassmann/acurast-deployer-service" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="lk" href="https://qvac.acurast.dev/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    <p class="desc">Self-hosted deployer that provisions the acurast-qvac private on-device LLM server to Acurast network phones — one-click deploy with live progress and tunnel URLs.</p>
+    <div class="links"><a class="lk primary" href="https://github.com/AndreasGassmann/acurast-deployer-service" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="lk" href="https://www.youtube.com/watch?v=PkkPGcsAdEs" target="_blank" rel="noopener">Video <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="lk" href="https://qvac.acurast.dev/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 14 14" width="12" fill="none"><path d="M2 7h9M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
     <div class="foot"><a href="../index.html">&larr; Back to all projects</a></div>
   </main></div>
 

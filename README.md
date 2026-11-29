@@ -1,9 +1,10 @@
 # QVAC Hackathon Showcase
 
-A filterable gallery of the QVAC Hackathon (Beta Edition) project submissions. It is a plain static site: no framework, no backend, no build step needed just to view it.
+A filterable gallery of the QVAC Hackathon I - Unleash Edge AI project submissions. It is a plain static site: no framework, no backend, no build step needed just to view it.
 
 ## What is inside
 
+- A **Winners** section above the main grid that surfaces the hackathon podium and track winners (1st/2nd/3rd place, track winners, honour prizes) with an award pill on each card. Projects flagged with `"podium": true` / `"award": "..."` in `projects.json` render here, and the track/category/search filters apply to it too (e.g. picking Psy Models leaves only the winner in that track).
 - Filter by **track** (General Purpose, Mobile, Psy Models, Tinkerer) and by **category** (Healthcare, Legal, Privacy/Security, Web3, Emergency, and more), with live counts, plus a **Has demo video** filter for the projects that include a demo.
 - A detail **modal** for each project, plus a standalone **page per project** at `projects/<slug>.html` with its own title, description, and Open Graph tags, so any single project can be shared and indexed.
 - A **cover image** per project.
@@ -39,3 +40,8 @@ python3 build_pages.py
 ## Deploy
 
 Any static host works (GitHub Pages, Netlify, Cloudflare Pages, and so on). All paths are relative.
+
+This is a plain static site, not a Jekyll site, so it does **not** use a Jekyll theme. The `.nojekyll`
+file at the root tells GitHub Pages to serve the files verbatim (skipping Jekyll), which avoids Jekyll
+ignoring any underscore-prefixed files or processing `{{ }}`-style syntax. Just publish the `website/`
+folder (e.g. GitHub Pages from the branch root) and it works as-is.
